@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+@theme {
+  --font-noto: "Noto Sans", sans-serif;
+}
+
+/*
+  npx @tailwindcss/cli -i ./input.css -o ./output.css --watch 
+*/
